@@ -1,0 +1,1 @@
+Chart_Summary.pptx の作成に使用する素材集
